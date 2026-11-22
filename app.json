@@ -3,7 +3,7 @@
   "slug": "scut-sonor",
   "name": "Scut Sonor — alungare câini",
   "version": "2.2.3",
-  "updated": "2026-11-20",
+  "updated": "2026-11-22",
   "description": "Scut Sonor — sunet puternic, strobe cu lanterna și ghid de siguranță pentru întâlniri cu câini periculoși. Un singur fișier, offline, fără urmărire.",
   "egress": [],
   "permissions": [
@@ -14,8 +14,8 @@
   "storageKeys": [
     "scut-sonor.lang"
   ],
-  "sizeBytes": 373014,
-  "sha256": "394d2b630d5a5c384c9b0b3d09876921133f22446f5bb2d3f9aeed060019514d",
+  "sizeBytes": 373074,
+  "sha256": "99d321ea53413f10fee9530a05226124dce6415f688cb958fb11c6203029bf65",
   "csp": {
     "present": true,
     "directives": {
@@ -26,7 +26,8 @@
       "media-src": "blob: data:",
       "connect-src": "'none'",
       "base-uri": "'none'",
-      "form-action": "'none'"
+      "form-action": "'none'",
+      "upgrade-insecure-requests": "''"
     },
     "scriptInline": "hash",
     "connect": "'none'"
