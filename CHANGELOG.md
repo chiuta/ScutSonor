@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — 2026-11-29
+
+- New collapsible block "How to use the app — steps & precautions" (6 points, all 8 languages; translations are machine-assisted): mode selection, EMIT start/stop (nothing starts by itself), separate strobe/day-mode buttons, and three caution points — hearing damage, photosensitive epilepsy / light sensitivity (the strobe stays under 3 Hz, which reduces but does not remove the risk), and not aiming light or sound at faces or ears at close range. Existing warnings are unchanged. New test `tests/tutorial.test.mjs`; `npm test` now also runs `tests/i18n.test.mjs`. Checksums recomputed with `fff-kit build.mjs apply`.
+
 ## 2.2.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii
