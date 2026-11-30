@@ -6,7 +6,7 @@ Sonido potente, estroboscopio de linterna y guía de seguridad ante perros pelig
 
 **[Abrir la aplicación →](https://scutsonor.chiuta.ro/)**
 
-_Versión: 2.2.3 · Última actualización: 2026-11-20_
+_Versión: 2.2.4 · Última actualización: 2026-11-30_
 
 | 1 | 2 | 3 |
 |---|---|---|
