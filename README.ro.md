@@ -39,4 +39,4 @@ Totul rulează în browser; fără cont, fără urmărire, fără cereri de reț
 
 ## Licență
 
-MIT © Alexandru-Ionuț Chiuță (Alexio)
+Apache-2.0 © Alexandru-Ionuț Chiuță (Alexio)

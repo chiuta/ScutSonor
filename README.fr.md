@@ -39,4 +39,4 @@ Tout s’exécute dans votre navigateur ; pas de compte, pas de suivi, aucune re
 
 ## Licence
 
-MIT © Alexandru-Ionuț Chiuță (Alexio)
+Apache-2.0 © Alexandru-Ionuț Chiuță (Alexio)

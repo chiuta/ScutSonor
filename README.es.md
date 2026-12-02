@@ -39,4 +39,4 @@ Todo se ejecuta en tu navegador; sin cuenta, sin seguimiento, sin peticiones de 
 
 ## Licencia
 
-MIT © Alexandru-Ionuț Chiuță (Alexio)
+Apache-2.0 © Alexandru-Ionuț Chiuță (Alexio)

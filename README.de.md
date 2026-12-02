@@ -39,4 +39,4 @@ Alles läuft im Browser; kein Konto, kein Tracking, keine Netzwerkanfragen, nich
 
 ## Lizenz
 
-MIT © Alexandru-Ionuț Chiuță (Alexio)
+Apache-2.0 © Alexandru-Ionuț Chiuță (Alexio)

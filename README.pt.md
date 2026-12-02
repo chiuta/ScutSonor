@@ -39,4 +39,4 @@ Tudo corre no seu navegador; sem conta, sem rastreamento, sem pedidos de rede, n
 
 ## Licença
 
-MIT © Alexandru-Ionuț Chiuță (Alexio)
+Apache-2.0 © Alexandru-Ionuț Chiuță (Alexio)

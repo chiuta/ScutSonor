@@ -39,4 +39,4 @@ Minden a böngészőben fut; nincs fiók, nincs követés, nincsenek hálózati 
 
 ## Licenc
 
-MIT © Alexandru-Ionuț Chiuță (Alexio)
+Apache-2.0 © Alexandru-Ionuț Chiuță (Alexio)
