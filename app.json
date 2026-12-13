@@ -14,8 +14,8 @@
   "storageKeys": [
     "scut-sonor.lang"
   ],
-  "sizeBytes": 397138,
-  "sha256": "8443837a4c9e16dabf845300ac48dcd5f90d20bc827e3321e051551c01144cc6",
+  "sizeBytes": 402677,
+  "sha256": "b4d6010c98459922aa8a189f9155de26283df5f6322ce426181c74ef562354df",
   "csp": {
     "present": true,
     "directives": {
