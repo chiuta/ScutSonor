@@ -6,7 +6,7 @@ Som potente, estroboscópio da lanterna e guia de segurança para encontros com 
 
 **[Abrir a aplicação →](https://scutsonor.chiuta.ro/)**
 
-_Versão: 2.2.4 · Última atualização: 2026-11-30_
+_Versão: 2.2.5 · Última atualização: 2026-12-13_
 
 | 1 | 2 | 3 |
 |---|---|---|

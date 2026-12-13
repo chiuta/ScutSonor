@@ -6,7 +6,7 @@ Hangos hang, zseblámpa-villogás és biztonsági útmutató veszélyes kutyákk
 
 **[Alkalmazás megnyitása →](https://scutsonor.chiuta.ro/)**
 
-_Verzió: 2.2.4 · Utolsó frissítés: 2026-11-30_
+_Verzió: 2.2.5 · Utolsó frissítés: 2026-12-13_
 
 | 1 | 2 | 3 |
 |---|---|---|

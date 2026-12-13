@@ -2,6 +2,9 @@ name: teste
 on:
   push:
   pull_request:
+permissions:
+  contents: read
+
 jobs:
   chrome:
     runs-on: ubuntu-26.04

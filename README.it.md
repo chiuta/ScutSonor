@@ -6,7 +6,7 @@ Suono potente, strobo della torcia e guida di sicurezza per incontri con cani pe
 
 **[Apri l’app →](https://scutsonor.chiuta.ro/)**
 
-_Versione: 2.2.4 · Ultimo aggiornamento: 2026-11-30_
+_Versione: 2.2.5 · Ultimo aggiornamento: 2026-12-13_
 
 | 1 | 2 | 3 |
 |---|---|---|

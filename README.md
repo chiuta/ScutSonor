@@ -6,7 +6,7 @@ Loud sound, flashlight strobe and a safety guide for encounters with dangerous d
 
 **[Open the app →](https://scutsonor.chiuta.ro/)**
 
-_Version: 2.2.4 · Last updated: 2026-11-30_
+_Version: 2.2.5 · Last updated: 2026-12-13_
 
 | 1 | 2 | 3 |
 |---|---|---|
