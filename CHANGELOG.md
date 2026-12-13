@@ -1,5 +1,10 @@
 # Changelog
 
+## Nepublicat
+
+- Tasta Esc oprește imediat emisia și lanterna (oprire de urgență de la tastatură).
+- Intensitatea aleasă se păstrează între sesiuni (cheie locală `scut-sonor.vol`; valorile în afara 5–100 se ignoră). Test: `tests/keys-vol.test.mjs`
+
 ## 2.2.5 — 2026-12-13
 
 Audit adversarial (13 decembrie 2026):
