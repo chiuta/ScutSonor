@@ -14,8 +14,8 @@
   "storageKeys": [
     "scut-sonor.lang"
   ],
-  "sizeBytes": 402677,
-  "sha256": "83614afcfee075c16b3dc7e1b8f8ad8ad39925dbd898791e81a74e6b73bab202",
+  "sizeBytes": 432262,
+  "sha256": "099569a89d22083a5a54ee9e5bf1cd1b432c8e204dd7423dbfd3d42b21d92e7a",
   "csp": {
     "present": true,
     "directives": {
@@ -56,11 +56,12 @@
       "a11y",
       "share",
       "ux",
-      "label"
+      "label",
+      "quality"
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "exit",
@@ -68,8 +69,20 @@
       "a11y",
       "share",
       "ux",
-      "label"
+      "label",
+      "quality"
     ]
   },
-  "selfSerializing": false
+  "selfSerializing": false,
+  "quality": {
+    "scores": {
+      "perf": 0,
+      "a11y": 0,
+      "bp": 0,
+      "seo": 0
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
