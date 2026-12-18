@@ -14,8 +14,8 @@
   "storageKeys": [
     "scut-sonor.lang"
   ],
-  "sizeBytes": 432262,
-  "sha256": "099569a89d22083a5a54ee9e5bf1cd1b432c8e204dd7423dbfd3d42b21d92e7a",
+  "sizeBytes": 433883,
+  "sha256": "e0e4191e364c8c25d74054c6136f1b5af7f17c6c2420b5ce319c798a984ddb2b",
   "csp": {
     "present": true,
     "directives": {
@@ -76,10 +76,10 @@
   "selfSerializing": false,
   "quality": {
     "scores": {
-      "perf": 0,
-      "a11y": 0,
-      "bp": 0,
-      "seo": 0
+      "perf": 90,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 92
     },
     "date": "2026-12-18",
     "tool": "Lighthouse 12.8.2",
