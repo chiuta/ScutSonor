@@ -6,7 +6,7 @@ Sunet puternic, strobe cu lanterna și ghid de siguranță pentru întâlniri cu
 
 **[Deschide aplicația →](https://scutsonor.chiuta.ro/)**
 
-_Versiune: 2.2.5 · Ultima actualizare: 2026-12-13_
+_Versiune: 2.3.0 · Ultima actualizare: 2026-12-26_
 
 | 1 | 2 | 3 |
 |---|---|---|
