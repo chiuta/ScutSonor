@@ -6,7 +6,7 @@ Son puissant, stroboscope de lampe torche et guide de sécurité face à des chi
 
 **[Ouvrir l’application →](https://scutsonor.chiuta.ro/)**
 
-_Version: 2.3.0 · Dernière mise à jour: 2026-12-26_
+_Version: 2.3.1 · Dernière mise à jour: 2026-12-27_
 
 | 1 | 2 | 3 |
 |---|---|---|

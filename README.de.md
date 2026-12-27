@@ -6,7 +6,7 @@ Lauter Ton, Taschenlampen-Stroboskop und Sicherheitsleitfaden für Begegnungen m
 
 **[App öffnen →](https://scutsonor.chiuta.ro/)**
 
-_Version: 2.3.0 · Zuletzt aktualisiert: 2026-12-26_
+_Version: 2.3.1 · Zuletzt aktualisiert: 2026-12-27_
 
 | 1 | 2 | 3 |
 |---|---|---|
